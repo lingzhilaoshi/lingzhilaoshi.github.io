@@ -1010,6 +1010,12 @@ tr.onr{scroll-margin-top:calc(var(--hh,0px) + 12px)}tr.onr.dgm td{border-bottom-
 @media(max-width:360px){.cuon.qt .thu{font-size:52px}.don{padding-left:14px;padding-right:14px}.ltabs.lgm{gap:18px}.ltabs.lgm button,.don .lgh b{font-size:24px}}@media(max-width:340px){.don .lgf .btn{padding:0 46px 0 26px}.ltabs.lgm{gap:14px}.ltabs.lgm button{font-size:21px}.don .lgh b{font-size:22px}}
 @media(min-width:801px) and (max-height:570px){.don .lgf:has(#lge:not([hidden])) .lgg{display:none}}
 
+/* ---------- Bài cô đưa lên còn chỗ cần xem lại (chỉ tài khoản giáo viên thấy) ---------- */
+.cob{margin:24px 0 6px;padding:16px 18px 14px;background:var(--field);box-shadow:inset 0 0 0 1px var(--line);max-width:760px}.cob h2{margin:0;font:400 25px/1.25 var(--vi)}.cob p,.coq p{margin:0;font-size:16px;line-height:1.55;overflow-wrap:anywhere}.cob .cor{margin-top:2px;font-size:15px;color:var(--mute)}
+.cob>div{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}.cob ul,.coq ul{list-style:none;margin:2px 0 0;padding:0}.cob li,.coq li{font-size:15.5px;line-height:1.5;padding:3px 0 0 14px;text-indent:-14px;overflow-wrap:anywhere}.cob li::before,.coq li::before{content:"– "}.cob .lnk{padding:8px 12px 4px 0}
+.coq{margin:0 0 18px;padding:14px 16px;background:var(--field);box-shadow:inset 0 0 0 1px var(--line);max-width:760px}.ln.tr0{grid-template-columns:44px minmax(0,1fr)}
+@media(max-width:640px){.cob{margin:14px 0 4px;padding:14px 16px 12px}.cob h2{font-size:21.5px}}
+
 /* ================================================================
    Điện thoại (từ 640 điểm trở xuống). Máy tính không dùng gì ở đây.
    Trên cùng: đang ở đâu. Dưới cùng: làm gì (thanh trang, hoặc nút của trang bài).
@@ -1551,6 +1557,9 @@ Object.assign(T.zh,{"qt_n": "老师", "qt_ns": "老师", "qt_in": "老师账号"
 Object.assign(T.vi,{"e_fgn": "Không thấy tài khoản với tên và lớp này. Bạn xem lại họ tên và lớp nhé.", "lg_e2q": "Chọn lớp nhé. Giáo viên thì bấm Tài khoản giáo viên ở dưới.", "lg_fg": "Quên mật khẩu?", "fg_t": "Đặt mật khẩu mới", "fg_w": "Mật khẩu mới", "fg_ok": "Đổi mật khẩu", "fg_note": "Đúng họ tên và lớp đã đăng ký là đổi được ngay. Cô sẽ thấy bạn vừa đổi mật khẩu.", "fg_back": "Quay lại đăng nhập", "fg_done": "Đã đổi mật khẩu", "fg_done2": "Lần sau đăng nhập bằng mật khẩu mới nhé.", "e_fgl": "Bạn đổi mật khẩu nhiều lần quá rồi. Đợi vài tiếng, hoặc nhờ cô đặt lại nhé.", "e_fgq": "Tài khoản giáo viên không đổi mật khẩu ở đây được.", "qt_fg": "Nhờ giáo viên còn lại đặt lại giúp, hoặc vào Danh sách bằng mã xem rồi đặt mật khẩu mới.", "lp_qm": "tự đổi mật khẩu {d}", "e_wrong": "Sai mật khẩu. Nếu quên thì bấm Quên mật khẩu nhé.", "lg_ch": "Không thấy lớp? Nhắn cô nhé.", "lg_demo": "Bản xem thử: Minh Anh, HSK4A, 123456.", "qt_demo": "Bản xem thử: Linh Chi, 123456.", "lg_note": "Cô xem được điểm và câu bạn viết. Tên bạn có thể hiện ở bảng xếp hạng trang chủ (ai mở web cũng thấy) và cạnh câu bạn viết (các bạn cũng đã viết thấy)."});
 Object.assign(T.en,{"e_fgn": "No account with this name and class. Check your name and class.", "lg_e2q": "Choose your class. Teachers, use Teacher account below.", "lg_fg": "Forgot password?", "fg_t": "Set a new password", "fg_w": "New password", "fg_ok": "Change password", "fg_note": "Use the name and class you signed up with. Your teacher will see that you changed your password.", "fg_back": "Back to sign in", "fg_done": "Password changed", "fg_done2": "Use the new password next time you sign in.", "e_fgl": "You’ve changed your password too many times. Wait a few hours, or ask your teacher to reset it.", "e_fgq": "Teacher passwords can’t be changed here.", "qt_fg": "Ask the other teacher to reset it, or open the Students page with the access code and set a new one.", "lp_qm": "changed own password {d}", "e_wrong": "Wrong password. If you forgot it, choose Forgot password.", "lg_ch": "Not listed? Ask your teacher.", "lg_demo": "Preview: Minh Anh, HSK4A, 123456.", "qt_demo": "Preview: Linh Chi, 123456.", "lg_note": "Your teacher sees your scores and sentences. Your name may show on the public leaderboard and beside sentences you share with classmates."});
 Object.assign(T.zh,{"e_fgn": "没有这个姓名和班级的账号。请再检查一下姓名和班级。", "lg_e2q": "请选择班级。老师请点下面的“老师账号”。", "lg_fg": "忘记密码？", "fg_t": "设置新密码", "fg_w": "新密码", "fg_ok": "修改密码", "fg_note": "请用注册时的姓名和班级。改好以后，老师会看到你改过密码。", "fg_back": "返回登录", "fg_done": "密码改好了", "fg_done2": "下次请用新密码登录。", "e_fgl": "你改密码的次数太多了。过几个小时再试，或者请老师帮你重设。", "e_fgq": "老师账号的密码不能在这里改。", "qt_fg": "请另一位老师帮你重设，或者用查看码打开“成绩”页面，再设置新密码。", "lp_qm": "{d}自己改了密码", "e_wrong": "密码不对。如果忘了，请点“忘记密码”。", "lg_ch": "没有你的班级？告诉老师一声。", "lg_demo": "预览版：Minh Anh, HSK4A, 123456", "qt_demo": "预览版：Linh Chi, 123456", "lg_note": "老师能看到你的分数和句子。你的名字可能会出现在首页的排行榜上，打开网站的人都能看到；写过句子的同学，也能看到你写的句子和名字。"});
+Object.assign(T.vi,{"co_bao": "Bài tập cô đưa lên có chỗ cần xem lại", "co_chi": "Chỉ tài khoản giáo viên thấy phần này.", "co_an": "{n} câu chưa hiện vì thiếu thông tin:", "co_du": "đủ câu, chỉ thiếu tranh:", "co_hong": "web chưa dùng được:", "co_ban": "web đang dùng bản cũ, bản kia chưa đọc được:", "co_c": "Câu thứ {n} trong file", "co_them": "và {n} chỗ nữa", "co_q": "{n} câu của bài này chưa hiện vì thiếu thông tin. Chỉ tài khoản giáo viên thấy phần này.", "co_bo": "Ẩn dòng này", "co_sach": "bài này đã có bài tập theo sách nên web không dùng thư mục này.", "co_chua": "web chưa có bài học này.", "co_trong": "chưa thấy file câu hỏi (tên như hsk4-bai9.json).", "co_lac": "File {x} không rõ của bài nào nên web chưa nhận. Kéo cả thư mục bài lên, đừng kéo từng file.", "co_zip": "File {x} là file nén nên web không đọc được. Giải nén ra rồi kéo thư mục lên.", "co_ten": "Thư mục “{x}” không rõ của bài nào nên web chưa nhận. Đặt tên như hsk4-bai9 rồi kéo lên lại.", "ce_viet": "file viết sai ở dòng {x}", "ce_trang": "trang này không có danh sách câu hỏi QDATA", "ce_rong": "chưa có câu hỏi", "ce_it": "cần ít nhất 2 lựa chọn", "ce_nhieu": "có hơn 8 lựa chọn", "ce_trung": "có hai lựa chọn giống nhau", "ce_dapan": "đáp án “{x}” không nằm trong các lựa chọn", "ce_dapan0": "chưa có đáp án", "ce_giay": "chưa có giây bắt đầu và kết thúc của đoạn nghe", "ce_nghe": "không thấy file nghe của bài", "ce_de": "chưa có đề", "ce_tu": "chưa có từ để đặt câu", "ce_muoi": "mỗi bài chỉ nhận 10 câu viết", "ce_anh": "không thấy tranh {x}, câu vẫn hiện", "ce_anh0": "không thấy tranh {x} cho thẻ từ", "wr_ph2": "Gõ câu đã sắp xếp…"});
+Object.assign(T.en,{"co_bao": "Some uploaded exercises need a look", "co_chi": "Only teacher accounts see this.", "co_an": "{n} {n|question is|questions are} hidden because something is missing:", "co_du": "all questions are here, only pictures are missing:", "co_hong": "the site can’t use it yet:", "co_ban": "the site is using the old version because it can’t read the other one:", "co_c": "Question {n} in the file", "co_them": "and {n} more", "co_q": "{n} {n|question|questions} in this lesson {n|is|are} hidden because something is missing. Only teacher accounts see this.", "co_bo": "Hide this", "co_sach": "this lesson already has workbook exercises, so the site doesn’t use this folder.", "co_chua": "the site doesn’t have this lesson yet.", "co_trong": "no question file yet (named like hsk4-bai9.json).", "co_lac": "The site can’t tell which lesson {x} belongs to, so it was skipped. Drag the whole lesson folder, not single files.", "co_zip": "{x} is a zip file, which the site can’t read. Unzip it, then drag the folder.", "co_ten": "The site can’t tell which lesson the folder “{x}” is for, so it was skipped. Rename it like hsk4-bai9 and upload it again.", "ce_viet": "the file has a mistake on line {x}", "ce_trang": "this page has no QDATA question list", "ce_rong": "no questions yet", "ce_it": "needs at least 2 options", "ce_nhieu": "has more than 8 options", "ce_trung": "two options are the same", "ce_dapan": "the answer “{x}” isn’t one of the options", "ce_dapan0": "no answer given", "ce_giay": "no start and end times for the audio", "ce_nghe": "no audio file for this lesson", "ce_de": "no question text", "ce_tu": "no word to use in the sentence", "ce_muoi": "a lesson can have at most 10 writing questions", "ce_anh": "picture {x} is missing, but the question still shows", "ce_anh0": "the word card picture {x} is missing", "wr_ph2": "Type the sentence in the correct order…"});
+Object.assign(T.zh,{"co_bao": "上传的练习有几处要看一下", "co_chi": "只有老师账号能看到这里。", "co_an": "有 {n} 题缺少信息，暂时没显示：", "co_du": "题目都在，只缺图片：", "co_hong": "网站还用不了：", "co_ban": "网站还在用旧的，另一份读不了：", "co_c": "文件里第 {n} 题", "co_them": "还有 {n} 处", "co_q": "这一课有 {n} 题缺少信息，暂时没显示。只有老师账号能看到这里。", "co_bo": "不再提示", "co_sach": "这一课已经有练习册的练习，所以网站不用这个文件夹。", "co_chua": "网站上还没有这一课。", "co_trong": "还没有题目文件（名字像 hsk4-bai9.json）。", "co_lac": "网站看不出 {x} 是哪一课的，所以没有收。请拖整个文件夹，不要拖单个文件。", "co_zip": "{x} 是压缩文件，网站读不了。请先解压，再把文件夹拖上去。", "co_ten": "网站看不出文件夹“{x}”是哪一课的，所以没有收。请改成 hsk4-bai9 这样的名字，再上传。", "ce_viet": "文件第 {x} 行写错了", "ce_trang": "这个页面里没有题目列表 QDATA", "ce_rong": "还没有题目", "ce_it": "至少要有 2 个选项", "ce_nhieu": "选项超过 8 个", "ce_trung": "有两个选项一样", "ce_dapan": "答案“{x}”不在选项里", "ce_dapan0": "没有答案", "ce_giay": "没有录音的开始和结束时间", "ce_nghe": "找不到这一课的录音", "ce_de": "没有题目内容", "ce_tu": "没有要用的词", "ce_muoi": "每课最多 10 道写作题", "ce_anh": "找不到图片 {x}，题目照常显示", "ce_anh0": "找不到生词卡的图片 {x}", "wr_ph2": "写出排好的句子…"});
 Object.assign(T.vi,{"dt_nav": "Các trang", "nv_dn": "Đã xong {n} việc", "xh_ct": "Cách tính điểm", "ex_mn": "Nghĩa câu", "ct_py": "Xem pinyin", "p_hint2": "Bấm để xem nghĩa, vuốt ngang để sang từ khác"});
 Object.assign(T.en,{"dt_nav": "Pages", "nv_dn": "{n} {n|task|tasks} done", "xh_ct": "How points work", "ex_mn": "Meaning", "ct_py": "Show pinyin", "p_hint2": "Tap for the meaning, swipe for the next word"});
 Object.assign(T.zh,{"dt_nav": "页面", "nv_dn": "已完成 {n} 项", "xh_ct": "怎么算分", "ex_mn": "看意思", "ct_py": "看拼音", "p_hint2": "点一下看意思，左右滑动换词"});
@@ -2065,7 +2074,7 @@ function progSync(el){
 
 /* ---------- Trang danh sách bài của một trình độ ---------- */
 /* ảnh của bài: web chính mỗi ảnh một tệp; bản xem thử gói ảnh cả bài vào một tệp im.json, tải sau khi trang đã hiện chữ rồi thay vào chỗ trống */
-const IMGS={},IMW=new Set(),imgOf=(m,n)=>(IMGS[m.id]||{})[n]||(IMW.has(m.id)?`data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='3'/%3E#${m.id}/${n}`:m.dir+'img/'+n+'.webp');
+const IMGS={},IMW=new Set(),imgOf=(m,n)=>(m.im&&m.im[n])||(IMGS[m.id]||{})[n]||(IMW.has(m.id)?`data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='3'/%3E#${m.id}/${n}`:m.dir+'img/'+n+'.webp');
 const imPack=m=>{if(IMGS[m.id]||IMW.has(m.id))return;IMW.add(m.id);fetch(m.dir+'im.json').then(x=>{if(!x.ok)throw 0;return x.json()}).then(P=>{IMGS[m.id]=P;IMW.delete(m.id);
   document.querySelectorAll(`img[src*="#${m.id}/"]`).forEach(i=>{const n=i.getAttribute('src').split('#'+m.id+'/')[1];if(P[n])i.src=P[n]})}).catch(()=>IMW.delete(m.id))};
 const tileHTML=l=>`<div class="tile" lang="zh" aria-hidden="true">${esc(l.tile||'')}</div>`;
@@ -2104,7 +2113,7 @@ const exParts=l=>l.bt?btN(l):l.parts.map((n,i)=>n?t('p'+(i+1))+' '+n:'').filter(
 function reviewHTML(){const cur=lvEx(rvFilter).length?rvFilter:latestL().level,pick=levelById(cur).vol;let ls=lvEx(cur);if(!ls[0].sgk)ls=ls.slice().reverse();
   const rows=ls.map(l=>{const u='#lesson-'+l.id+'-quiz';return `<div class="lsr ls2 rvr"><a class="th" href="${u}" tabindex="-1" aria-hidden="true">${l.cv?cvHTML(l):l.cover?`<img src="${imgOf(l,l.cover)}" alt="" loading="lazy">`:tileHTML(l)}</a><div class="tx"><a class="t" href="${u}"><span class="lb">${esc(t('lesson_n',{n:l.n}))}</span>${esc(l.zh)}</a><div class="sub"><span class="nv0">${esc(lvi(l))}</span>${esc(t('bt_n',{n:l.ex})+(LANG==='zh'?'：':': ')+exParts(l).join(LANG==='zh'?'，':', '))}</div><p class="prog" data-prog="${l.id}"></p></div><a class="btn" data-qb="${l.id}" data-k="start_review" href="${u}">${esc(t('start_review'))}</a></div>`}).join('');
   return `<section class="sec"><div class="crumb">${backBtn()}</div>
-<div class="ph"><h1>${esc(t('rv_h',{v:'~'})).replace('~',`<span class="it">${levelById(cur).name}</span>`)}</h1></div>
+<div class="ph"><h1>${esc(t('rv_h',{v:'~'})).replace('~',`<span class="it">${levelById(cur).name}</span>`)}</h1></div>${coBao()}
 ${lvBar('rvf',cur,0,2)}${volBar(cur,2)}${!pick&&ls[0].bt?`<p class="lsbk">${esc(t('rv_book',{b:ls[0].sgk}))}</p>`:''}</section>${pick?'':`
 <section class="sec" style="padding-top:28px"><div class="lslist">${rows}</div></section>`}`;
 }
@@ -2290,7 +2299,7 @@ function nvProg(x){if(x.k==='other')return t('nv_self');if(x.k==='quiz'){const b
 /* báo cho cô: gửi dấu đã xong lên máy chủ, lần trước lỗi mạng thì lần sau gửi lại. Bài tập thì ưu tiên gửi cả bài (điểm và câu viết) */
 function tkSend(){const w=whoTag();if(!w)return;myTasks().forEach(x=>{if(!TK[x.id]||nvSrv(x)||SENT.has(x.id)||(x.k==='quiz'&&qzSend(x)))return;SENT.add(x.id);srvCall({type:'tick',id:x.id,name:w,on:1}).then(j=>{if(j&&j.ok)tkHome();else SENT.delete(x.id)})})}
 /* bài tập đã nộp trên máy này mà cô chưa nhận được (lúc nộp chưa ghi tên hoặc mất mạng): gửi lại. OUT: bài đang trên đường gửi */
-const OUT=new Set(),wrOf=Q=>Q.qs.filter(q=>q.wr).map(q=>({n:+String(q.img||'').replace(/\D/g,'')||q.i+1,w:q.zh,t:String(Q.picks[q.i]||'').trim()}));
+const OUT=new Set(),wrOf=Q=>Q.qs.filter(q=>q.wr).map(q=>({n:wrN(q),w:q.zh.replace(/\s+/g,''),t:String(Q.picks[q.i]||'').trim()}));
 function qzSend(x){if(OUT.has(x.l))return true;if(L&&L.id===x.l)return L.resend();const l=lessonById(x.l),k=x.l+':quiz',Q=LS.get(k,null);if(!l||!Q||!Q.submitted||!Q.res||Q.res.sent==='ok')return false;
   postResult(l,Q.res,()=>{const q=LS.get(k,null);if(q&&q.res&&q.res.at===Q.res.at){q.res=Q.res;LS.set(k,q)}},wrOf(Q));return true}
 let tkT=0;const tkHome=()=>{clearTimeout(tkT);tkT=setTimeout(()=>{const g=()=>loadHome(true);HM.busy?HM.busy.then(g):g()},300)};
@@ -2707,7 +2716,7 @@ document.addEventListener('click',e=>{
   sgStop();const a=$('#aud'),rg=b.dataset.aud.split(',').map(Number),st=rg[0];let ri=0;
   $$('.aud.on').forEach(x=>{x.classList.remove('on');x.textContent=x.dataset.lab||t('play')});
   if(audB===b){a.pause();audB=null;return}
-  if(L&&a.dataset.src!==L.meta.dir+'audio.mp3'){a.src=L.meta.dir+'audio.mp3';a.dataset.src=L.meta.dir+'audio.mp3'}
+  {const f=L?auOf(L.meta):'';if(f&&a.dataset.src!==f){a.src=f;a.dataset.src=f}}
   audB=b;b.classList.add('on');b.textContent=t('loading');a.preload='auto';
   const seek=()=>{try{a.currentTime=st}catch(_){}};
   if(a.readyState>=1)seek();else a.addEventListener('loadedmetadata',seek,{once:true});
@@ -3019,8 +3028,138 @@ document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.tar
 let L=null;const CACHE={},LTAI={};
 /* tải dữ liệu một bài: đang tải thì chờ chung lượt đó, không tải hai lần; lỗi mạng thì lần sau tải lại */
 const loadLs=id=>{if(CACHE[id])return Promise.resolve(CACHE[id]);const m=lessonById(id);if(!m)return Promise.reject(0);
-  return LTAI[id]=LTAI[id]||fetch(m.dir+'data.json').then(x=>{if(!x.ok)throw 0;return x.json()}).then(j=>{delete LTAI[id];return CACHE[id]=j},e=>{delete LTAI[id];throw e})};
+  return LTAI[id]=LTAI[id]||Promise.all([fetch(m.dir+'data.json').then(x=>{if(!x.ok)throw 0;return x.json()}),coCho(m)]).then(([j,B])=>{delete LTAI[id];return CACHE[id]=B?coGhep(m,j,B):j},e=>{delete LTAI[id];throw e})};
+/* ---------- Bài tập cô tự đưa lên ----------
+   Cô đưa thư mục như hsk4-bai9/ vào bai-cua-co/ trên GitHub là bài tự hiện ở đúng chỗ, không phải sửa trang này.
+   bai-cua-co/danh-sach.json ghi tên mọi tệp trong đó, GitHub tự viết lại mỗi lần dựng web. Cách viết bài: bai-cua-co/huong-dan.txt.
+   LS 'co' nhớ những bài đã thấy lần trước để mở web là có ngay. l.co: chỗ để bài tập của cô, l.p0, l.x0, l.t0: số câu và chữ bìa vốn có của bài */
+/* đọc một giá trị viết kiểu JSON hoặc kiểu JavaScript (khoá không ngoặc, nháy đơn, dấu phẩy thừa), bắt đầu ở vị trí i */
+function docJS(s,i){
+  const W=/(?:\s|\/\/[^\n]*|\/\*[^]*?\*\/)*/y,K=/[A-Za-z_$][\w$]*/y,N=/[+-]?(?:\d+\.?\d*|\.\d+)(?:[eE][+-]?\d+)?/y,TU={true:true,false:false,null:null,undefined:null},TH={n:'\n',t:' ',r:'',b:'',f:'','\n':''};
+  const ws=()=>{W.lastIndex=i;W.exec(s);i=W.lastIndex},hong=()=>{const e=new Error('json');e.dong=s.slice(0,i).split('\n').length;e.gan=s.slice(Math.max(0,i-24),i+16).replace(/\s+/g,' ').trim();throw e};
+  const chu=q=>{let o='';for(i++;;){const c=s[i];if(c===undefined||(c==='\n'&&q!=='`'))hong();if(c===q){i++;return o}
+    if(c==='\\'){const n=s[i+1];if(n==='u'){const h=s.slice(i+2,i+6);if(!/^[\da-f]{4}$/i.test(h))hong();o+=String.fromCharCode(parseInt(h,16));i+=6}else{o+=n in TH?TH[n]:n;i+=2}continue}
+    o+=c;i++}};
+  const gt=()=>{ws();const c=s[i];let x;
+    if(c==='{'||c==='['){const m=c==='[',z=m?']':'}',o=m?[]:{};for(i++;;){ws();if(s[i]===z){i++;return o}let k;
+      if(!m){if(s[i]==='"'||s[i]==="'")k=chu(s[i]);else{K.lastIndex=i;if(!(x=K.exec(s)))hong();k=x[0];i=K.lastIndex}ws();if(s[i]!==':')hong();i++}
+      const v=gt();if(m)o.push(v);else if(k!=='__proto__')o[k]=v;ws();if(s[i]===',')i++;else if(s[i]!==z)hong()}}
+    if(c==='"'||c==="'"||c==='`'){let v=chu(c);for(;;){ws();if(s[i]!=='+')return v;i++;ws();if(!/["'`]/.test(s[i]||''))hong();v+=chu(s[i])}}
+    N.lastIndex=i;if((x=N.exec(s))){i=N.lastIndex;return +x[0]}
+    K.lastIndex=i;if((x=K.exec(s))&&Object.prototype.hasOwnProperty.call(TU,x[0])){i=K.lastIndex;return TU[x[0]]}
+    hong()};
+  return gt()}
+/* mã bài trong tên thư mục: "hsk4-bai9", "HSK4 bài 09", "hsk4_9 (1)" đều là hsk4-9. Tên tệp thì xét chặt hơn: hsk4-bai9.json, hsk4-bai9-w31.jpg */
+const boDau=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),maSo=m=>m?'hsk'+m[1]+'-'+ +m[2]:'',
+  maBai=s=>maSo(/hsk\W*([1-6])\D*?0*(\d{1,2})(?!\d)/.exec(boDau(s))),maTep=f=>maSo(/hsk[\W_]*([1-6])[\W_]*(?:bai)?[\W_]*0*(\d{1,2})(?!\d)/.exec(boDau(f).replace(/\.\w+$/,'')));
+/* chia danh sách tệp thành từng bài: {mã bài: [{d: thư mục, f: tệp câu hỏi, F: file nghe và tranh của bài}]}, f và F ghi cả đường dẫn. Danh sách trống: chưa có tệp câu hỏi, nhiều hơn một: cô đưa lên mấy bản ở mấy chỗ.
+   F xếp tệp nằm cùng chỗ lên trước, rồi tới tệp của bài đó ở chỗ khác: cô sửa mà chỉ kéo lại tệp câu hỏi thì vẫn dùng file nghe và tranh cũ.
+   Tệp nào có số bài trong tên thì theo tên tệp, không thì theo tên thư mục, nên kéo cả thư mục hay kéo từng tệp đều nhận được.
+   lac: những thứ web chưa nhận: co_zip tệp nén, co_ten thư mục không rõ bài nào, co_lac tệp không rõ bài nào */
+function nhomBai(P){const G={},lac=[],roi=[],sau=x=>x.split('/').length,
+    O=P.map(p=>{p=String(p).replace(/^\/+/,'');const k=p.lastIndexOf('/')+1,d=p.slice(0,k),f=p.slice(k),S=d.split('/');let c='',g='';for(let i=S.length-2;i>=0&&!c;i--)if((c=maBai(S[i])))g=S.slice(0,i+1).join('/')+'/';
+      const id=maTep(f)||c;return {p,d,f,id,le:id!==c,g:id===c?g:d}}),
+    hang=o=>/\.json$/i.test(o.f)?/^bai-tap\.json$/i.test(o.f)||maTep(o.f)?1:4:/^index\.html?$/i.test(o.f)?2:/\.html?$/i.test(o.f)?3:0;
+  O.forEach(o=>{if(/\.(?:zip|rar|7z)$/i.test(o.f)){lac.push(['co_zip',o.f]);return}
+    if(!o.id){const t=/^bai-cua-co\/([^\/]+)\//.exec(o.p);if(t){if(!lac.some(x=>x[1]===t[1]))lac.push(['co_ten',t[1]])}else if(o.d==='bai-cua-co/'&&!/^(?:danh-sach\.json|huong-dan\.txt|readme\.md)$/i.test(o.f))roi.push(o.f);return}
+    const B=G[o.id]=G[o.id]||[],h=hang(o);if(!h)return;
+    const gan=x=>(o.le?x.d===o.d:x.p.startsWith(o.g))?0:1,c={d:o.g,f:o.p,h,F:O.filter(x=>x.id===o.id&&/\.(?:jpe?g|png|webp|gif|mp3|m4a|ogg|wav)$/i.test(x.f)).sort((a,b)=>gan(a)-gan(b)||sau(a.p)-sau(b.p)||(a.p<b.p?-1:1)).map(x=>x.p)},i=B.findIndex(x=>x.d===c.d);
+    if(i<0)B.push(c);else if(h<B[i].h)B[i]=c});
+  for(const id in G){G[id].sort((a,b)=>a.h-b.h||a.d.length-b.d.length);G[id].forEach(c=>{delete c.h})}
+  if(roi.length)lac.push(['co_lac',roi.slice(0,3).join(', ')+(roi.length>3?'…':'')]);return {G,lac}}
+/* dấu ngắn của một chuỗi, để biết có đổi không */
+const bam=z=>{let h=5381;for(let i=0;i<z.length;i++)h=(h*33^z.charCodeAt(i))>>>0;return h.toString(36)};
+/* đọc một bài tập. txt: nội dung bai-tap.json, hoặc trang bài tập có QDATA. F: các tệp đi kèm.
+   Trả về q: câu đã chỉnh cho web; loi: [[câu thứ mấy trong tệp (0: cả bài), mã lỗi, chi tiết, vài chữ đầu của câu]]; mp3; im: tranh; tu: tranh của từ; sg: dấu để biết bài có đổi không; luc: giờ làm bài (mục luc), để chọn bản mới nhất */
+function docBai(txt,F){
+  const loi=[],R={q:[],loi,mp3:'',im:{},tu:{},sg:'',luc:''};let J,G=[],g;txt=String(txt||'').replace(/^\uFEFF/,'');
+  try{if(/^\s*</.test(txt)){const m=/\bQDATA\s*=\s*(?=\[)/.exec(txt);if(!m){loi.push([0,'trang','','']);return R}J=docJS(txt,m.index+m[0].length);
+      if((g=/\bGROUPS\s*=\s*(?=\[)/.exec(txt)))try{G=docJS(txt,g.index+g[0].length)}catch(e){}}
+    else J=docJS(txt,0)}catch(e){loi.push([0,'viet',e.dong||'',e.gan||'']);return R}
+  if(Array.isArray(J))J={q:J};if(J&&J.luc)R.luc=String(J.luc).replace(/\D/g,'').slice(0,14);if(!J||!Array.isArray(J.q)||!J.q.length){loi.push([0,'rong','','']);return R}
+  const ten=x=>String(x).split('/').pop().toLowerCase(),goc=x=>ten(x).replace(/\.(?:jpe?g|png|webp|gif)$/,''),A=F.filter(f=>/\.(?:jpe?g|png|webp|gif)$/i.test(f)),M=F.filter(f=>/\.(?:mp3|m4a|ogg|wav)$/i.test(f)),
+    anh=n=>n?A.find(f=>ten(f)===ten(n))||A.find(f=>goc(f)===goc(n))||A.find(f=>goc(f).endsWith('-'+goc(n))||goc(n).endsWith('-'+goc(f)))||'':'';R.mp3=M.find(f=>ten(f)==='audio.mp3')||M[0]||'';
+  const sach=v=>v==null||typeof v==='object'?'':String(v).replace(/<br\s*\/?>/gi,'\n').replace(/<u\b[^>]*>([^]*?)<\/u>/gi,'⟦$1⟧').replace(/<\/?[a-z][^<>]*>/gi,'').replace(/&nbsp;/g,' ').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&amp;/g,'&').trim(),
+    o_=v=>sach(v).replace(/[⟦⟧]/g,'').replace(/[_＿]{2,}|（[\s\u3000]*）|\([\s\u3000]*\)/g,'___'),cai=/^[A-H]\s*[.．、:：)）]\s*/,gon=s=>s.replace(/[\s，。、！？,.!?“”"'‘’：:；;…]/g,''),
+    giay=v=>String(v).trim().split(':').reduce((a,b)=>a*60+(b===''?NaN:+b),0),
+    noi=s=>s.split(/(?=(?:男|女|问|[AB])\s*[:：])/).map(x=>x.trim()).filter(Boolean).map(x=>{const m=/^(男|女|问|[AB])\s*[:：]\s*([^]*)$/.exec(x);return m?[m[2].trim(),0,0,m[1],0]:[x,0,0,'',0]}).filter(x=>x[0]);
+  let Q=[],doan='';
+  J.q.forEach((x,i)=>{const L=(k,c)=>{loi.push([i+1,k,c==null?'':String(c).slice(0,60),x?(o_(x.zh)||sach(x.t)).replace(/\s+/g,' ').slice(0,18):''])};if(!x||typeof x!=='object'){L('rong');return}
+    const wr=!!x.wr||+x.part===5;let p=wr?4:+x.part===1?2:+x.part;if(![2,3,4].includes(p))p=x.aud?3:x.ctx?4:2;
+    const d={part:p,zh:o_(x.zh),py:o_(x.py),t:sach(x.t),o:[],a:'',ex:sach(x.ex)};['why','why_en','t_en','ex_en'].forEach(k=>{const v=sach(x[k]);if(v)d[k]=v});
+    if(x.img){const a=anh(x.img);if(a)d.tep=a;else L('anh',x.img)}
+    if(wr){if(!d.zh){L('tu');return}if(Q.filter(y=>y.wr).length>9){L('muoi');return}d.wr=1;if(d.zh.length<=6)d.big=1;if(!d.t)d.t='Đặt một câu tiếng Trung có dùng từ “'+d.zh+'”';Q.push(d);return}
+    let O=(Array.isArray(x.o)?x.o:[]).map(y=>Array.isArray(y)?[o_(y[0]),sach(y[1])]:y&&typeof y==='object'?[o_(y.zh||y.v),sach(y.py)]:[o_(y),'']).filter(y=>y[0]);
+    if(O.length>1&&O.every((y,k)=>cai.test(y[0])&&y[0][0]==='ABCDEFGH'[k]))O=O.map(y=>[y[0].replace(cai,''),y[1].replace(cai,'')]);
+    if(O.length<2||O.length>8){L(O.length<2?'it':'nhieu',O.length);return}if(new Set(O.map(y=>y[0])).size<O.length){L('trung');return}
+    let a=o_(x.a);if(!O.some(y=>y[0]===a)){const k=/^[A-H]\s*[.．、)）]?$/i.test(a)?'ABCDEFGH'.indexOf(a[0].toUpperCase()):-1,y=O[k]||(gon(a)&&O.find(z=>gon(z[0])===gon(a)));if(!y){L('dapan',a);return}a=y[0]}
+    d.o=O;d.a=a;if(p>2||x.fix||O.length>4)d.fix=1;if(x.say&&d.zh)d.say=1;if(x.bank)d.bank=1;
+    if(p===3){const r=(Array.isArray(x.aud)?[].concat(...x.aud):String(x.aud==null?'':x.aud).split(/[,;\s]+/).filter(Boolean)).map(giay);
+      if(!r.length||r.length%2||r.some((v,k)=>!(v>=0)||(k%2&&v<=r[k-1]))){L('giay',x.aud);return}if(!R.mp3){L('nghe');return}d.aud=r.join(',');if(!d.t&&!d.zh)d.t='Nghe và chọn đáp án đúng';
+      let l=(Array.isArray(x.lines)?x.lines:[]).filter(y=>Array.isArray(y)&&sach(y[0])).map(y=>[sach(y[0]),+y[1]||0,+y[2]||0,['男','女','问'].includes(y[3])?y[3]:'',y[4]?1:0]);
+      const m=/(?:Lời nghe|Lời thoại|Transcript|录音)\s*[:：]\s*([^]+)$/i.exec(d.ex);if(!l.length&&m)l=noi(m[1]);if(l.length)d.lines=l}
+    else if(!d.zh&&!d.t){L('de');return}
+    if(p===4){const c=sach(x.ctx);if(c){doan=c;d.ctx=c;const y=sach(x.ctxpy);if(y)d.ctxpy=y}else if(x.ctx===undefined?d.zh.includes('___'):x.ctx!==null)d.rieng=1;
+      const e=(Array.isArray(x.ev)?x.ev:[]).map(sach).filter(y=>y&&!d.rieng&&doan.includes(y));if(e.length)d.ev=e}
+    Q.push(d)});
+  Q.forEach(d=>{if(d.t_en)return;let m=/^Nghe và chọn đáp án đúng(?: \(đề câu (\d+)\))?$/.exec(d.t);if(m)d.t_en='Listen and choose the correct answer'+(m[1]?' (question '+m[1]+')':'');
+    else if((m=/^(Nhìn tranh, tự đ|Đ)ặt một câu tiếng Trung có dùng từ “(.+)”$/.exec(d.t)))d.t_en=(m[1]==='Đ'?'Write':'Look at the picture and write')+' a Chinese sentence using “'+m[2]+'”'});
+  /* xếp theo phần: kết hợp từ, nghe, đọc, viết; nhóm câu dùng chung các từ để điền thì có khung từ ở trên */
+  const pg=d=>d.wr?5:d.part,bo=d=>d.o.map(y=>y[0]).join('|');Q=Q.map((d,i)=>[d,i]).sort((a,b)=>pg(a[0])-pg(b[0])||a[1]-b[1]).map(x=>x[0]);
+  Q.forEach((d,i)=>{if(d.wr||d.ctx||d.o.length<5||d.bank)return;if([Q[i-1],Q[i+1]].some(e=>e&&!e.wr&&!e.ctx&&e.part===d.part&&bo(e)===bo(d)))d.bank=1});Q.forEach(d=>{if(d.bank)d.fix=1});
+  /* số của câu viết: theo số trong tên tranh (w31.jpg, hsk4-bai9-w31.jpg là 31), không có thì đếm từ 31 */
+  const V=Q.filter(d=>d.wr),S=V.map(d=>+(/(\d+)\D*$/.exec(goc(d.tep||''))||[])[1]||0),dung=new Set(S).size===S.length&&S.every(n=>n>0&&n<1000);V.forEach((d,i)=>{d.no=dung?S[i]:31+i});
+  Q.forEach((d,i)=>{if(d.tep){d.img=d.wr?'w'+d.no:'c'+(i+1);R.im[d.img]=d.tep;delete d.tep}});
+  (Array.isArray(G)?G:[]).forEach(n=>(n&&Array.isArray(n.words)?n.words:[]).forEach(w=>{const a=Array.isArray(w)&&anh(w[4]);if(a)R.tu[String(w[0]).trim()]=a}));
+  if(J.anh&&typeof J.anh==='object')Object.keys(J.anh).forEach(k=>{const a=anh(J.anh[k]);if(a)R.tu[k.trim()]=a;else loi.push([0,'anh',J.anh[k],k])});
+  R.sg=bam(JSON.stringify(Q.map(d=>[pg(d),d.zh,d.t,d.a,d.o.map(y=>y[0]),d.ctx||'',d.aud||''])));
+  R.q=Q;return R}
+/* số câu từng phần, để ghi ở trang Bài tập (8 câu nghĩa của từ do web tự ra từ các từ của bài) */
+const demBai=q=>[8,...[2,3,4,5].map(p=>q.filter(d=>(d.wr?5:d.part)===p).length)];
+const COV=2,COQ={},COX=new Set();let coB=null,coAt=0,COT='';
+LESSONS.forEach(l=>{l.p0=l.parts;l.x0=l.ex;l.t0=l.tile});
+/* ?v= là lần dựng web: cô thay file nghe hay tranh cùng tên thì máy học sinh lấy bản mới ngay */
+const coU=(x,v)=>x.split('/').map(encodeURIComponent).join('/')+(v?'?v='+v:''),coSo=()=>{const C=LS.get('co',null);return C&&C.v===COV&&C.L?C:{L:{},lac:[]}};
+const coBo=l=>{l.co=null;l.tile=l.t0;l.im=null;l.au='';l.parts=l.p0;l.ex=l.x0};
+const coNap=C=>{COT=C.t||'';LESSONS.forEach(l=>{if(l.bt)return;const c=C.L[l.id];if(c&&c.p){l.co=c;l.parts=c.p;l.ex=c.p.reduce((a,b)=>a+b,0)}else coBo(l)})};
+coNap(coSo());
+async function coDoc(c,v){const x=await fetch(coU(c.f,v),{cache:'no-cache'});if(!x.ok)throw 0;return docBai(await x.text(),c.F)}
+/* xem cô có đưa bài mới hay sửa bài cũ không. Mỗi lần web được dựng lại thì t đổi, lúc đó mới đọc lại các bài */
+function coTai(){return coB=coB||(async()=>{try{const x=await fetch('bai-cua-co/danh-sach.json?t='+Math.floor(Date.now()/2e4),{cache:'no-cache'});if(!x.ok)return;const j=await x.json(),C=coSo();coAt=Date.now();if(C.t===j.t)return;
+    const {G,lac}=nhomBai(Array.isArray(j.f)?j.f:[]),N={v:COV,t:j.t,L:{},lac};
+    await Promise.all(Object.keys(G).map(async id=>{const l=lessonById(id),K=G[id];if(!l||l.bt||!K.length){N.L[id]={k:!l?'co_chua':l.bt?'co_sach':'co_trong'};return}
+      try{const B=await Promise.all(K.map(c=>coDoc(c,j.t)));let i=0;B.forEach((b,k)=>{if(b.q.length&&(!B[i].q.length||b.luc>B[i].luc))i=k}); /* có mấy bản thì dùng bản làm sau cùng */
+        const b=B[i],c=Object.assign({},K[i],{e:b.loi});B.forEach((x,k)=>{if(k!==i&&!x.q.length)c.e=c.e.concat(x.loi.map(e=>[0,e[1],e[2],'',K[k].f]))});
+        if(b.q.length){c.p=demBai(b.q);c.s=b.sg}COQ[id]=b;N.L[id]=c}
+      catch(e){N.t='';if(C.L[id])N.L[id]=C.L[id]}})); /* rớt mạng giữa chừng: giữ như cũ, lần sau xem lại */
+    LS.set('co',N);const k=(A,id)=>JSON.stringify(A[id]),doi=Object.keys(Object.assign({},C.L,N.L)).filter(id=>k(C.L,id)!==k(N.L,id));coNap(N);if(doi.length||k(C,'lac')!==k(N,'lac'))coMoi(doi)}
+  catch(e){}finally{coB=null}})()}
+/* có bài mới: vẽ lại trang Bài học, Bài tập và dòng "Bài mới nhất" ở trang chủ. Bài nào đang mở thì lần mở sau mới đổi, để không cắt ngang lúc đang làm */
+function coMoi(A){const r=parse('#'+cur);A.forEach(id=>COX.add(id));['review','bai-hoc'].forEach(k=>{if(!VIEWS[k])return;if(r.key===k)saveScroll();dropView(k);if(r.key===k)render(cur,true,r)});heroSync()}
+/* bài tập của cô cho một bài học. Bài chưa có bài tập thì đợi một chút xem cô vừa đưa lên không. Thư mục vừa đổi chỗ thì đợi danh sách mới rồi mở lại */
+const coCho=async m=>{if(m.bt)return null;if(!m.co&&!m.ex&&coB)await Promise.race([coB,new Promise(x=>setTimeout(x,2500))]);
+  for(let i=0;m.co;i++){const c=m.co;try{const B=COQ[m.id]||(COQ[m.id]=await coDoc(c,COT));if(B.q.length)return B;coBo(m)}catch(e){await coB;if(i>1||m.co===c)throw e}}
+  return null};
+function coGhep(m,D,B){const u=x=>coU(x,COT);D.q=B.q;D.sg=B.sg;D.loi=B.loi;m.au=B.mp3?u(B.mp3):'';m.im={};for(const k in B.im)m.im[k]=u(B.im[k]);m.tile=m.t0;
+  if(m.tile){const W=D.groups.flatMap(g=>g.words);if(W.some(w=>B.tu[w.zh])){W.forEach((w,i)=>{if(B.tu[w.zh]){w.img='t'+i;m.im[w.img]=u(B.tu[w.zh])}else w.noimg=1});m.tile=''}} /* bài chưa có tranh cho thẻ từ thì dùng tranh của cô */
+  return D}
+/* quay lại web sau một lúc thì xem lại. Cô đang đợi ở trang Bài tập thì cứ 20 giây xem một lần, bài vừa đưa lên tự hiện */
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-coAt>(isCo()?15e3:3e5))coTai()});
+setInterval(()=>{if(!document.hidden&&isCo()&&parse('#'+cur).key==='review')coTai()},2e4);
+/* Chỗ web chưa đọc được trong bài cô đưa lên: chỉ tài khoản giáo viên thấy, ở đầu trang Bài tập và trong bài đó */
+const coTen=id=>{const l=lessonById(id);return l?lname(l):id.toUpperCase().replace('-',' '+t('nf_l')+' ')},coHoa=s=>s[0].toUpperCase()+s.slice(1);
+const coLoi=e=>{const s=t('ce_'+e[1]+(e[1]==='dapan'&&!e[2]||e[1]==='anh'&&!e[0]?'0':''),{x:e[2]});return e[0]?t('co_c',{n:e[0]})+(e[3]?' ('+e[3]+')':'')+': '+s:coHoa(s)+(e[4]?' ('+e[4].replace(/^bai-cua-co\//,'')+')':'')};
+const coDs=E=>`<ul>${E.slice(0,8).map(e=>`<li>${esc(coLoi(e))}</li>`).join('')}${E.length>8?`<li>${esc(t('co_them',{n:E.length-8}))}</li>`:''}</ul>`,coAn=E=>E.filter(e=>e[0]&&e[1]!=='anh');
+function coBao(){if(!isCo())return '';const C=coSo(),A=LS.get('coan',[]),D=(C.lac||[]).map(x=>[x.join(),`<p>${esc(t(x[0],{x:x[1]}))}</p>`]);
+  Object.keys(C.L).sort((a,b)=>a.localeCompare(b,'en',{numeric:true})).forEach(id=>{const c=C.L[id],E=c.e||[],n=coAn(E).length,b=x=>`<p><b>${esc(coTen(id))}</b>: ${esc(x)}</p>`;
+    if(c.k)D.push([id+c.k,b(t(c.k))]);else if(E.length)D.push([id+JSON.stringify(E),b(t(!c.p?'co_hong':n?'co_an':E.some(e=>e[1]==='anh')?'co_du':'co_ban',{n}))+coDs(E)])});
+  const X=D.map(([k,h])=>[bam(k),h]).filter(x=>!A.includes(x[0]));
+  return X.length?`<div class="cob"><h2>${esc(t('co_bao'))}</h2><p class="cor">${esc(t('co_chi'))}</p>${X.map(([k,h])=>`<div>${h}<button class="lnk" type="button" data-coan="${k}">${esc(t('co_bo'))}</button></div>`).join('')}</div>`:''}
+document.addEventListener('click',e=>{const n=e.target.closest('[data-coan]');if(n){LS.set('coan',LS.get('coan',[]).concat(n.dataset.coan).slice(-40));coMoi([])}}); /* cô đã biết: ẩn trên máy này, có gì đổi thì lại hiện */
+
+const auOf=m=>m.au||m.dir+'audio.mp3',wrN=q=>q.no||+String(q.img||'').replace(/\D/g,'')||q.i+1; /* file nghe của bài tập; số của câu viết */
 async function openLesson(id,tab,keep){
+  if(COX.has(id)){COX.delete(id);delete CACHE[id];if(L&&L.id===id)L=null;dropView('lesson-'+id)} /* cô vừa sửa bài này */
   const meta=lessonById(id),key='lesson-'+id;
   if(!CACHE[id]){
     dropView('loading');const ld=viewEl('loading',()=>`<div style="padding:80px 32px;min-height:70vh;color:var(--mute)">${esc(t('loading_lesson'))}</div>`);showView('loading');scrollTo(0,0);
@@ -3116,10 +3255,11 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-bl]');if(!
   sgPlay(L.meta.dir+'bt.mp3',x,y,{tx:b.dataset.tx,tick:c=>b.style.setProperty('--p',Math.max(0,Math.min(100,(c-x)/(y-x)*100))+'%'),end:()=>{b.classList.remove('on');b.style.removeProperty('--p')}});b.classList.add('on')},true);
 function makeLesson(meta,D){
   const NS=uk(meta.id+':');const S={get:(k,d)=>LS.get(NS+k,d),set:(k,v)=>LS.set(NS+k,v)};
-  const VOCAB=D.groups.flatMap(g=>g.words),byZh=Object.fromEntries(VOCAB.map(w=>[wk(w),w])),Lt='ABCDEF',EX=!!meta.ex;
+  const VOCAB=D.groups.flatMap(g=>g.words),byZh=Object.fromEntries(VOCAB.map(w=>[wk(w),w])),Lt='ABCDEFGH',EX=!!meta.ex;
+  const Q0=EX&&D.sg?S.get('quiz',null):null,GIU=!!(Q0&&Q0.submitted&&Array.isArray(Q0.qs)&&Q0.sg!==D.sg); /* đã nộp rồi cô mới sửa bài: vẫn cho xem đúng bài đã nộp */
   VOCAB.forEach(w=>{if(w.a)SAYF[wk(w)]=[meta.dir+(meta.sgk?'text.mp3':'say.mp3'),w.a[0],w.a[1]];else if(meta.say)SAYF[w.zh]=meta.dir+'say/'+w.img+'.mp3'});
   const o={id:meta.id,meta,tab:S.get('tab','vocab'),tx:0,QP:S.get('qpage',1),gi:S.get('gi',0)};
-  if(D.imf)imPack(meta);const BT=EX&&D.bt?btKit(meta,D.bt):null,PG=BT?BT.PG:[1,2,3,4,5].filter(p=>p===1||D.q.some(d=>(d.wr?5:d.part)===p)),pno=p=>PG.indexOf(p)+1,pgName=p=>BT?BT.name(p):t('p'+p);if(!PG.includes(o.QP))o.QP=1;
+  if(D.imf)imPack(meta);const BT=EX&&D.bt?btKit(meta,D.bt):null,PG=BT?BT.PG:[1,2,3,4,5].filter(p=>p===1||(GIU?Q0.qs:D.q).some(d=>(d.wr?5:d.part)===p)),pno=p=>PG.indexOf(p)+1,pgName=p=>BT?BT.name(p):t('p'+p);if(!PG.includes(o.QP))o.QP=1;
   const TX=D.texts||[];o.tx=Math.max(0,Math.min(TX.length-1,+S.get('tx',0)||0));if(meta.sgk)TX.forEach(x=>x.L.forEach(l=>{if(!l.k)l.p.forEach((_,i)=>{let z='';for(let j=i;j<l.p.length;j++){z+=l.p[j][0];if(!SAYF[z])SAYF[z]=[meta.dir+'text.mp3',l.p[i][2],l.p[j][3]]}})}));
   const okTab=k=>k==='text'&&!TX.length||k==='gram'&&!D.grammar.length||isEx(k)&&!EX?'vocab':k;o.tab=okTab(o.tab);
   o.skey=()=>'L:'+o.id+':'+o.tab+(o.tab==='quiz'?':'+o.QP:o.tab==='text'?':'+o.tx:'');
@@ -3130,11 +3270,15 @@ function makeLesson(meta,D){
   function buildQ(){if(BT)return BT.build();
     const pool=VOCAB.filter(w=>w.pos!=='danh từ riêng'&&!(D.nopool||[]).includes(w.zh)),cl=D.clash||{};
     const qs=shuffle(pool).slice(0,8).map(w=>({part:1,zh:w.zh,py:w.py,big:1,say:1,tk:'q_meaning',opts:shuffle([w,...shuffle(pool.filter(x=>x.zh!==w.zh&&!(cl[w.zh]||[]).includes(x.zh))).slice(0,3)]).map(x=>({v:x.vi,w:x.zh})),ans:w.vi}));
-    return qs.concat(D.q.map(d=>({part:d.part,zh:d.zh,py:d.py,t:d.t,t_en:d.t_en,say:d.say,aud:d.aud,img:d.img,wr:d.wr,big:d.big,bank:d.bank,opts:(d.fix?d.o:shuffle(d.o)).map(([v,py])=>({v,py,zh:1})),ans:d.a}))).map((q,i)=>Object.assign(q,{i}));
+    return qs.concat(D.q.map(d=>({part:d.part,zh:d.zh,py:d.py,t:d.t,t_en:d.t_en,say:d.say,aud:d.aud,img:d.img,no:d.no,wr:d.wr,big:d.big,bank:d.bank,opts:(d.fix?d.o:shuffle(d.o)).map(([v,py])=>({v,py,zh:1})),ans:d.a}))).map((q,i)=>Object.assign(q,{i}));
   }
-  function enrich(qs){if(BT)return qs;let k=0,prev=null;qs.forEach(q=>{if(q.part===1){q.pg=1;if(byZh[q.zh])q.py=byZh[q.zh].py;return}const d=D.q[k++];if(!d)return;if(d.zh===q.zh){q.py=d.py;const P=new Map((d.o||[]).map(x=>[x[0],x[1]]));(q.opts||[]).forEach(x=>{if(P.has(x.v))x.py=P.get(x.v)})}Object.assign(q,{t:d.t,t_en:d.t_en,why:d.why,why_en:d.why_en,ex_en:d.ex_en,lines:d.lines,ev:d.ev,ex:d.ex,ctx:d.ctx,ctxpy:d.ctxpy,ctxInh:false});if(q.part===4&&!q.wr&&!q.bank){if(q.ctx)prev=[q.ctx,q.ctxpy];else if(prev){q.ctx=prev[0];q.ctxpy=prev[1];q.ctxInh=true}}q.pg=q.wr?5:q.part});return qs}
-  const fresh=()=>({v:1,qs:buildQ(),picks:{},startedAt:null,submitted:false,res:null});
-  let Q=EX?S.get('quiz',null):{v:1,qs:[],picks:{},startedAt:null,submitted:false,res:null};if(!Q||!Array.isArray(Q.qs)||BT&&!BT.same(Q.qs))Q=fresh();enrich(Q.qs);
+  function enrich(qs){if(BT)return qs;let k=0,prev=null;qs.forEach(q=>{if(q.part===1){q.pg=1;if(byZh[q.zh])q.py=byZh[q.zh].py;return}const d=D.q[k++];if(!d)return;if(d.zh===q.zh){q.py=d.py;const P=new Map((d.o||[]).map(x=>[x[0],x[1]]));(q.opts||[]).forEach(x=>{if(P.has(x.v))x.py=P.get(x.v)})}Object.assign(q,{t:d.t,t_en:d.t_en,why:d.why,why_en:d.why_en,ex_en:d.ex_en,lines:d.lines,ev:d.ev,ex:d.ex,ctx:d.ctx,ctxpy:d.ctxpy,ctxInh:false});if(q.part===4&&!q.wr&&!q.bank){if(q.ctx)prev=[q.ctx,q.ctxpy];else if(prev&&!d.rieng){q.ctx=prev[0];q.ctxpy=prev[1];q.ctxInh=true}}q.pg=q.wr?5:q.part});return qs}
+  const fresh=()=>Object.assign({v:1,qs:buildQ(),picks:{},startedAt:null,submitted:false,res:null},D.sg?{sg:D.sg}:{});
+  /* cô sửa bài trong lúc học sinh đang làm dở: câu nào không đổi thì giữ nguyên lựa chọn */
+  const coDoi=A=>{const N=fresh(),P=A.picks||{},K=q=>JSON.stringify([q.part,q.wr?1:0,q.zh,q.t,q.ans,q.aud||'',q.opts.map(x=>x.v).sort()]),M=new Map(A.qs.map(q=>[K(q),q])),W=A.qs.filter(q=>q.part===1);
+    N.qs=(W.length?W.concat(N.qs.filter(q=>q.part!==1)):N.qs).map((q,i)=>{const c=M.get(K(q));if(c&&P[c.i]!=null)N.picks[i]=P[c.i];return Object.assign({},q,{i},c?{opts:c.opts}:{})});
+    if(Object.keys(N.picks).length)N.startedAt=A.startedAt;return N};
+  let Q=EX?S.get('quiz',null):{v:1,qs:[],picks:{},startedAt:null,submitted:false,res:null};if(!Q||!Array.isArray(Q.qs)||BT&&!BT.same(Q.qs))Q=fresh();if(!GIU){if(D.sg&&Q.sg!==D.sg)Q=coDoi(Q);enrich(Q.qs)}
   const save=()=>{if(EX)S.set('quiz',Q)};save();let sT=null;const saveSoon=()=>{clearTimeout(sT);sT=setTimeout(save,400)};
   let R=S.get('review',{qs:[],done:[]});if(BT)R.qs=R.qs.filter(q=>BT.LIST[q.i]&&BT.LIST[q.i].n===q.n&&BT.LIST[q.i].d.a===q.ans);
 
@@ -3149,7 +3293,7 @@ function makeLesson(meta,D){
 <section class="lsec" id="vVocab" hidden><div class="chips" id="chips"></div><div class="vtools"><span class="mute" id="vCount"></span><button class="btn ghost" id="btnPres">${esc(t('one_by_one'))}</button></div><div class="cards" id="cards"></div></section>
 <section class="lsec" id="vText" hidden></section>
 <section class="lsec" id="vGram" hidden><div id="gram"></div></section>
-<section class="lsec" id="vQuiz" hidden><div id="result"></div><div id="wrBoard"></div><div id="pages"></div></section>
+<section class="lsec" id="vQuiz" hidden>${(E=>E.length&&isCo()?`<div class="coq"><p>${esc(t('co_q',{n:E.length}))}</p>${coDs(E)}</div>`:'')(coAn(D.loi||[]))}<div id="result"></div><div id="wrBoard"></div><div id="pages"></div></section>
 <section class="lsec" id="vWrong" hidden><p class="mute" style="margin:6px 0 0" id="revSub"></p><div id="revTop"></div><div id="rev"></div></section>
 </div>`;
     $('#pX').textContent=t('close');$('#pPrev').textContent=t('prev');$('#pNext').textContent=t('next');$('#pSay').innerHTML=ICON+' '+esc(t('listen'));$('#pSpk').setAttribute('aria-label',t('listen'));$('#pHint').textContent=t(DT.matches?'p_hint2':'p_hint');
@@ -3313,25 +3457,28 @@ Reply ONLY with JSON in this exact shape:
     const ask=q.tk?t(q.tk):tr(q,'t'),gm=ask&&(q.part===3?/^(.{6,}?\s*[(（])(.{3,})([)）])$/:q.part===2?/^([^“]{6,}?)(“.+”)()$/:/^$/).exec(ask);if(ask)h+=`<div class="ask${q.part===1?' lap':''}">${gm?`<i class="as0">${esc(gm[1])}</i><span>${esc(gm[2])}</span><i class="as0">${esc(gm[3])}</i>`:esc(ask)}</div>`;
     if(q.aud)h+=`<button class="aud" data-aud="${esc(q.aud)}">${esc(t('play'))}</button>`;
     h+=`</div>${q.say&&q.zh?`<button class="say" data-say="${esc(q.zh)}" aria-label="${esc(t('listen'))}">${ICON}</button>`:''}</div>`;
-    if(q.wr)h+=`<textarea class="wri" data-i="${q.i}" rows="2" lang="zh" placeholder="${esc(t('wr_ph',{w:q.zh}))}">${pre==='q'?esc(Q.picks[q.i]||''):''}</textarea><div class="warn" hidden></div>`;
+    if(q.wr)h+=`<textarea class="wri" data-i="${q.i}" rows="2" lang="zh" placeholder="${esc(t(q.zh.includes('/')?'wr_ph2':'wr_ph',{w:q.zh}))}">${pre==='q'?esc(Q.picks[q.i]||''):''}</textarea><div class="warn" hidden></div>`;
     else h+=`<div class="opts${q.opts.length>4?' o6':q.opts.every(x=>x.zh?x.v.length<7&&(x.py||'').length<22:optLabel(q,x.v).length<31)?' o2'+(pyGon(q.opts.map(x=>[x.v,x.py]))?' pi':''):''}">${q.opts.map((x,k)=>`<button class="opt" data-o="${esc(x.v)}"><span class="l">${Lt[k]}</span><span class="v${x.zh?' zs':''}">${esc(optLabel(q,x.v))}${x.py?`<span class="py">${esc(x.py)}</span>`:''}</span></button>`).join('')}</div>`;
     return h+`<div class="exp" hidden></div></div>`;
   }
   function optLabel(q,v){if(q.part===1&&LANG==='en'){const x=q.opts.find(x=>x.v===v),w=x&&byZh[x.w];if(w&&w.en)return w.en}return v}
   function listenHTML(q){const Ls=q.lines;if(!Ls||!Ls.length)return '';const keys=Ls.filter(l=>l[4]);
+    if(!Ls[0][2])return `<div class="lis">${Ls.map(l=>`<div class="ln tr0"><span class="sp">${esc(SPK[l[3]]?t(SPK[l[3]]):l[3]||'')}</span><span class="lt">${esc(l[0])}</span></div>`).join('')}</div>`;
     return `<div class="lis"><div class="lh"><b>${esc(t('seg_audio',{a:fmt(Ls[0][1]),b:fmt(Ls[Ls.length-1][2])}))}</b>${keys.length?', '+esc(t('ans_at',{t:keys.map(l=>fmt(l[1])+'–'+fmt(l[2]+.9)).join(', ')})):''}<div class="mute" style="font-size:13px">${esc(t('sec_note'))}</div></div>${Ls.map(l=>`<div class="ln${l[4]?' k':''}"><span class="tm">${fmt(l[1])}</span><span class="sp">${SPK[l[3]]?esc(t(SPK[l[3]])):''}</span><span class="lt">${esc(l[0])}</span>${l[4]?`<button class="aud sm" data-aud="${Math.max(0,l[1]-.3).toFixed(1)},${(l[2]+.35).toFixed(1)}">${esc(t('play_line'))}</button>`:''}</div>`).join('')}</div>`}
+  const exGon=q=>{let x=String(tr(q,'ex')||'').replace(/^(?:Đáp án|Answer)\s*[:：]?\s*(?:[A-H]\s*[.．、:：]\s*)?/,'');if(x.startsWith(q.ans))x=x.slice(q.ans.length).replace(/^[\s.。,，;:—–-]+/,'');return x}; /* bỏ phần nhắc lại đáp án */
   function whyHTML(q,pick){let h='';
     if(q.why)h+=`<p>${esc(tr(q,'why'))}</p>`;else if(q.part===1){const w=byZh[q.zh];h+=`<p><span class="zs">${esc(q.zh)}</span> (${esc(q.py)}) = “${esc(optLabel(q,q.ans))}”${w&&w.pos?' · '+esc(posTr(w.pos)):''}</p>`}
-    if((q.part===2||q.bank)&&q.ex)h+=`<p class="tr">${esc(tr(q,'ex')).replace(/’/g,"'")}</p>`;
+    if((q.part===2||q.bank)&&q.ex)h+=`<p class="tr">${esc(tr(q,'ex')).replace(/’/g,"'")}</p>`;else if(!q.why&&q.part===4&&!q.wr&&q.ex){const x=exGon(q);if(x)h+=`<p class="tr">${esc(x)}</p>`}
     if(pick!=null&&pick!==q.ans){if(q.part===1){const x=q.opts.find(x=>x.v===pick),w=x&&byZh[x.w];if(w)h+=`<p class="mute">${esc(t('pick_is',{p:optLabel(q,pick),w:w.zh,py:w.py}))}</p>`}else{const w=byZh[pick];if(w)h+=`<p class="mute">${esc(t('you_chose',{w:w.zh,py:w.py,m:meanOf(w)}))}</p>`}}
     if(q.ev&&q.ev.length)h+=`<p class="mute">${esc(t('ev_note'))}</p>`;return h+listenHTML(q)}
   const expWrong=(q,pick)=>`<div class="eh"><span class="tg">${esc(pick==null?t('blank'):t('wrong'))}</span><span>${esc(t('answer'))} <b${q.part>1?' class="zs"':''}>${esc(optLabel(q,q.ans))}</b></span></div>${whyHTML(q,pick)}`;
+  const tuB=q=>q.opts.map(x=>x.v).sort().join('|'); /* các từ để điền: mỗi nhóm một khung */
   function renderQuiz(){
     if(BT){$('#pages').innerHTML=BT.pages(Q,o.QP);BT.sync();if(Q.submitted)paint();else $('#result').innerHTML='';loadBoard(meta,$('#wrBoard'));upd();return}
     const qs=Q.qs,pages={1:'',2:'',3:'',4:'',5:''};
     qs.forEach(q=>{const p=q.pg;
-      if(!pages[p]){pages[p]=`<div class="pgh"><h3>${esc(t('part_n',{n:pno(p)}))}: ${esc(t('p'+p))}</h3><p>${esc(t('p'+p+'d'))}. ${esc(t('q_n',{n:qs.filter(x=>x.pg===p).length}))}</p></div>`;if(p===3)pages[p]+=`<div class="box">${esc(t('full_audio'))}<audio controls preload="none" src="${meta.dir}audio.mp3"></audio></div>`}
-      if(q.bank&&!(qs[q.i-1]||{}).bank)pages[p]+=`<div class="box bk0">${esc(t('bank_box'))} <span class="zs">${q.opts.map(x=>esc(x.v)).join(' · ')}</span></div>`;
+      if(!pages[p]){pages[p]=`<div class="pgh"><h3>${esc(t('part_n',{n:pno(p)}))}: ${esc(t('p'+p))}</h3><p>${esc(t('p'+p+'d'))}. ${esc(t('q_n',{n:qs.filter(x=>x.pg===p).length}))}</p></div>`;if(p===3)pages[p]+=`<div class="box">${esc(t('full_audio'))}<audio controls preload="none" src="${esc(auOf(meta))}"></audio></div>`}
+      if(q.bank&&!(T0=>T0&&T0.bank&&T0.pg===q.pg&&tuB(T0)===tuB(q))(qs[q.i-1]))pages[p]+=`<div class="box bk0">${esc(t('bank_box'))} <span class="zs">${q.opts.map(x=>esc(x.v)).join(' · ')}</span></div>`;
       if(q.wr&&!(qs[q.i-1]||{}).wr)pages[p]+=`<div class="box wb0">${esc(t(CAN_LOGIN||ME?'wr_box':'wr_box0'))}</div>`;
       pages[p]+=qHTML(q,'q')});
     $('#pages').innerHTML=PG.map(p=>`<div class="pg" data-pg="${p}"${p===o.QP?'':' hidden'}>${pages[p]}</div>`).join('');
@@ -3369,12 +3516,12 @@ Reply ONLY with JSON in this exact shape:
     $('#qnav').onclick=e=>{const b=e.target.closest('[data-go]');if(e.target.closest('[data-nop]')){$('#qnav').hidden=true;$('#qcount').setAttribute('aria-expanded','false');trySubmit();return}if(!b)return;$('#qnav').hidden=true;$('#qcount').setAttribute('aria-expanded','false');jump(+b.dataset.go)};
     $('#pages').onclick=e=>{const b=e.target.closest('.opt');if(!b||Q.submitted)return;const i=+b.closest('.q').dataset.i;Q.picks[i]=b.dataset.o;if(!Q.startedAt)Q.startedAt=Date.now();b.parentElement.querySelectorAll('.opt').forEach(x=>x.classList.toggle('sel',x===b));if(BT)BT.after(Q.qs[i],b.dataset.o,b.closest('.q'));animIn(b,'pop');save();upd()};
     $('#pages').oninput=e=>{const ci=e.target.closest('.bci');if(ci){if(Q.submitted)return;const i=+ci.closest('.q').dataset.i,v=ci.value.trim();if(v)Q.picks[i]=v;else delete Q.picks[i];if(!Q.startedAt)Q.startedAt=Date.now();saveSoon();upd();return}
-      const ta=e.target.closest('.wri');if(!ta||Q.submitted)return;const q=Q.qs[+ta.dataset.i],v=ta.value.trim();if(v)Q.picks[q.i]=v;else delete Q.picks[q.i];if(!Q.startedAt)Q.startedAt=Date.now();const w=ta.nextElementSibling;w.hidden=!v||v.includes(q.zh);w.textContent=t('wr_warn',{w:q.zh});saveSoon();upd()};
+      const ta=e.target.closest('.wri');if(!ta||Q.submitted)return;const q=Q.qs[+ta.dataset.i],v=ta.value.trim();if(v)Q.picks[q.i]=v;else delete Q.picks[q.i];if(!Q.startedAt)Q.startedAt=Date.now();const w=ta.nextElementSibling;w.hidden=!v||q.zh.split(/[\s\/，、|…+]+/).filter(Boolean).every(x=>v.includes(x));w.textContent=t('wr_warn',{w:q.zh});saveSoon();upd()};
     $('#result').onclick=e=>{if(e.target.closest('[data-nop]'))trySubmit()};
     $('#rev').onclick=revClick;$('#revTop').onclick=e=>{if(e.target.closest('#revReset')){R.done=[];S.set('review',R);renderReview()}};
   }
   function trySubmit(){
-    if(Q.submitted){dlg(t('redo_msg'),t('redo'),t('cancel'),()=>{Q=fresh();enrich(Q.qs);save();[1,2,3,4,5].forEach(p=>{SCR['L:'+o.id+':quiz:'+p]=null});o.QP=1;S.set('qpage',1);renderQuiz();scrollTo(0,0)});return}
+    if(Q.submitted){dlg(t('redo_msg'),t('redo'),t('cancel'),()=>{if(GIU){S.set('quiz',null);S.set('qpage',1);COX.add(o.id);openLesson(o.id,'quiz');return}Q=fresh();enrich(Q.qs);save();[1,2,3,4,5].forEach(p=>{SCR['L:'+o.id+':quiz:'+p]=null});o.QP=1;S.set('qpage',1);renderQuiz();scrollTo(0,0)});return}
     const left=Q.qs.filter(q=>Q.picks[q.i]==null);
     if(left.length){dlg(t('left_msg',{n:left.length}),t('submit_anyway'),t('keep_going'),submit,()=>jump(left[0].i));return}
     submit();
@@ -3395,7 +3542,7 @@ Reply ONLY with JSON in this exact shape:
   o.resend=()=>{if(!Q.submitted||!Q.res||Q.res.sent==='ok')return false;sendNow();return true};
   function paint(fx){
     if(BT){if(fx){$('#pages').innerHTML=BT.pages(Q,1);BT.sync()}}else Q.qs.forEach(q=>{const box=$('#q'+q.i);if(!box)return;const ex=box.querySelector('.exp');
-      if(q.wr){box.querySelector('.wri').readOnly=true;ex.hidden=false;ex.className='exp okx';ex.innerHTML=`${fbBox(meta.id+'|'+(+String(q.img||'').replace(/\D/g,'')||q.i+1),Q.picks[q.i])}<b>${esc(t('sample'))}</b> <span class="zs">${esc(q.ex)}</span>`;return}
+      if(q.wr){box.querySelector('.wri').readOnly=true;ex.hidden=false;ex.className='exp okx';ex.innerHTML=`${fbBox(meta.id+'|'+wrN(q),Q.picks[q.i])}<b>${esc(t('sample'))}</b> <span class="zs">${esc(q.ex)}</span>`;return}
       const pick=Q.picks[q.i],ok=pick===q.ans;box.classList.add(ok?'ok':'bad');box.querySelector('.opts').classList.add('locked');
       box.querySelectorAll('.opt').forEach(b=>{b.classList.remove('sel');if(b.dataset.o===q.ans)b.classList.add('right');else if(b.dataset.o===pick)b.classList.add('wrong')});
       if(!ok){ex.hidden=false;ex.className='exp';ex.innerHTML=expWrong(q,pick);if(q.ev)box.querySelector('.cx').innerHTML=ctxHTML(q,true)}});
@@ -3430,7 +3577,7 @@ Reply ONLY with JSON in this exact shape:
 
 /* ---------- Khởi động ---------- */
 setLang(LANG);
-route();
+coTai();route();
 }
 </script>
 </body>
