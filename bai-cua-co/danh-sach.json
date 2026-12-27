@@ -1,0 +1,4 @@
+---
+layout: null
+---
+{"t":"{{ site.time | date: '%s' }}","f":[{% assign n = 0 %}{% for x in site.static_files %}{% assign d = x.path | slice: 0, 4 %}{% if x.path contains '/bai-cua-co/' or d == '/hsk' or d == '/HSK' %}{% if n > 0 %},{% endif %}{{ x.path | jsonify }}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}]}

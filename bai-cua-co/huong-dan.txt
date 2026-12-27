@@ -1,0 +1,331 @@
+HƯỚNG DẪN LÀM BÀI TẬP HSK 4 CHO WEB LỚP 灵芝老师
+Cập nhật 27/12/2026
+
+
+========== DÀNH CHO CÔ ==========
+
+LÀM BÀI
+1. Mở một cuộc trò chuyện mới với Claude. Gửi kèm file này, file Word bài tập, và file nghe mp3 nếu bài có phần nghe.
+2. Nhắn: "Làm bài tập HSK4 Bài 9 theo file hướng dẫn này."
+3. Claude gửi lại file nén hsk4-bai9.zip. Cô tải về máy tính rồi giải nén: bấm chuột phải vào file, chọn Extract All (máy Mac thì bấm đúp). Cô sẽ có thư mục hsk4-bai9.
+
+ĐƯA LÊN WEB
+4. Đăng nhập GitHub bằng tài khoản đã nhận lời mời, rồi mở trang này:
+   https://github.com/lingzhilaoshi/lingzhilaoshi.github.io/upload/main/bai-cua-co
+   Nếu trang hiện chữ "Uploads are disabled" thì đang đăng nhập nhầm tài khoản, hoặc cô chưa bấm nhận lời mời trong email của GitHub.
+5. Kéo cả thư mục hsk4-bai9 vào ô giữa trang. Đợi các file hiện đủ rồi bấm nút xanh "Commit changes" ở cuối trang.
+6. Khoảng 3 phút sau, mở web, vào Bài tập, chọn HSK4: bài đã có ở đó. Bài 1 đến 10 nằm trong HSK4 上, Bài 11 đến 20 nằm trong HSK4 下.
+
+KHI CẦN SỬA
+- Nhắn Claude chỗ cần sửa rồi làm lại từ bước 3. Web tự dùng bản mới nhất.
+- Không thấy bài, hoặc bài thiếu câu: đăng nhập web bằng tài khoản giáo viên rồi mở trang Bài tập. Đầu trang ghi rõ chỗ nào chưa được, cô chép gửi cho Claude sửa.
+
+Cô không cần đọc phần bên dưới, phần đó viết cho Claude.
+
+
+========== DÀNH CHO CLAUDE ==========
+
+Đọc hết phần này rồi hãy làm. Bản mới nhất của hướng dẫn: https://lingzhilaoshi.github.io/bai-cua-co/huong-dan.txt
+
+
+1. VIỆC CẦN LÀM
+
+Cô gửi file Word chép từ sách bài tập, kèm file nghe mp3 nếu bài có phần nghe.
+Bạn làm ra MỘT thư mục, ví dụ cho HSK4 Bài 9:
+
+  hsk4-bai9/
+    hsk4-bai9.json      câu hỏi, đáp án, lời giải (mục 3 và 4)
+    hsk4-bai9.mp3       file nghe, nếu bài có phần nghe (mục 5)
+    hsk4-bai9-w31.jpg   tranh, nếu bài có tranh (mục 6)
+
+Rồi nén thành hsk4-bai9.zip gửi cho cô. Cô tự đưa lên web.
+Web nhận bài theo tên file, nên MỌI file đều mở đầu bằng hsk4-bai9. Tên viết thường, không dấu, không có khoảng trắng, số bài từ 1 đến 20.
+Không phải làm trang web. Web lớp có sẵn trang bài tập, chỉ cần dữ liệu đúng dạng dưới đây.
+Bài 1 đến 8 đã có bài tập trên web. Cô nhờ làm lại một trong các bài đó thì báo cho cô biết là bài mới sẽ thay bài đang có.
+
+
+2. QUY TẮC
+
+- Giữ đúng đề, lựa chọn, thứ tự và số câu như file Word. Không bỏ câu, không đổi chữ trong đề.
+  Thấy chỗ chép sai rõ ràng (thiếu chữ, nhầm chữ gần giống) thì sửa và báo cho cô biết.
+- Đáp án lấy trong file Word. Nếu file Word không có đáp án thì bạn tự làm, rồi kê ra cho cô những câu bạn tự chọn đáp án để cô xem lại.
+- Chữ Hán giản thể. Mọi chữ Hán học sinh nhìn thấy đều có pinyin đi kèm.
+- Lời giải viết tiếng Việt đơn giản, 1 đến 2 câu. Web có cả bản tiếng Anh nên viết thêm bản tiếng Anh.
+- Từ mới, pinyin, nghĩa, ngữ pháp của bài đã có trên web, mở ra dùng cho thống nhất:
+    Bài 8 đến 20:  https://lingzhilaoshi.github.io/lessons/hsk4/09-data.json   (09 là số bài, luôn 2 chữ số)
+    Bài 1 đến 7:   https://lingzhilaoshi.github.io/lessons/hsk4-7/data.json
+  Không mở được thì dùng từ trong file Word.
+- Không đưa tên, điểm hay thông tin của học sinh vào các file này.
+
+
+3. BÀI CÓ 5 PHẦN
+
+  Phần 1  Nghĩa của từ   web tự ra 8 câu từ các từ mới của bài. KHÔNG viết phần này.
+  Phần 2  Kết hợp từ     "part": 2   chọn từ đúng điền vào cụm từ hoặc câu ngắn, ôn cả ngữ pháp
+  Phần 3  Nghe hiểu      "part": 3
+  Phần 4  Đọc hiểu       "part": 4   điền từ vào câu, đọc đoạn văn rồi chọn đáp án
+  Phần 5  Viết câu       "part": 5   nhìn tranh đặt câu, hoặc sắp xếp từ thành câu
+
+Phần nào file Word không có thì bỏ qua, trừ phần 2: các bài đã có trên web đều có 12 đến 13 câu phần 2, ra từ từ mới và ngữ pháp của bài.
+Nếu file Word không có phần này thì ra khoảng 12 câu tương tự (8 câu kết hợp từ, 4 câu ngữ pháp) và nói với cô là phần này bạn tự ra.
+
+
+4. FILE CÂU HỎI hsk4-bai9.json
+
+Một file JSON, mã UTF-8, dạng {"q": [ câu 1, câu 2, ... ]}. Ví dụ đủ các dạng câu:
+
+{"q": [
+  {"part": 2,
+   "zh": "___帽子", "py": "___ màozi",
+   "t": "Chọn từ đúng để có nghĩa “đội mũ”",
+   "o": [["戴","dài"], ["乘坐","chéngzuò"], ["参观","cānguān"], ["提醒","tíxǐng"]],
+   "a": "戴",
+   "ex": "戴帽子 = đội mũ",
+   "why": "戴 dùng cho đồ đội, đeo trên người như mũ, kính, đồng hồ → 戴帽子. 乘坐 là đi tàu, xe; 参观 là tham quan; 提醒 là nhắc nhở.",
+   "t_en": "Choose the word that means “wear a hat”",
+   "ex_en": "戴帽子 = wear a hat",
+   "why_en": "戴 is used for things such as hats, glasses and watches → 戴帽子. 乘坐 means to take a train or bus, 参观 to visit, 提醒 to remind."},
+
+  {"part": 3,
+   "t": "Nghe và chọn đáp án đúng (đề câu 1)",
+   "aud": "0,13.2",
+   "o": [["不饿","bú è"], ["想吃巧克力","xiǎng chī qiǎokèlì"], ["不想吃东西","bù xiǎng chī dōngxi"], ["正在减肥","zhèngzài jiǎnféi"]],
+   "a": "正在减肥",
+   "lines": [["饿了吧？",1.7,2.3,"男",0], ["来块巧克力怎么样？",3.2,4.7,"男",0], ["不，我最近在减肥，我吃个西红柿吧。",5.6,9.0,"女",1], ["女的是什么意思？",11.2,12.8,"问",0]],
+   "why": "Nữ nói 我最近在减肥 (dạo này tôi đang giảm cân) → 正在减肥. 不想吃东西 sai vì cô ấy vẫn ăn 西红柿 (cà chua).",
+   "t_en": "Listen and choose the correct answer (question 1)",
+   "why_en": "The woman says 我最近在减肥 (I’m trying to lose weight at the moment) → 正在减肥. 不想吃东西 is wrong because she does eat a 西红柿 (tomato)."},
+
+  {"part": 4,
+   "zh": "从北京___高铁去上海，四五个小时就能到，特别快。",
+   "py": "Cóng Běijīng ___ gāotiě qù Shànghǎi, sì-wǔ ge xiǎoshí jiù néng dào, tèbié kuài.",
+   "say": 1,
+   "o": [["景点","jǐngdiǎn"], ["实际上","shíjìshàng"], ["提醒","tíxǐng"], ["下降","xiàjiàng"], ["乘坐","chéngzuò"], ["打扰","dǎrǎo"]],
+   "a": "乘坐",
+   "ex": "从北京乘坐高铁去上海，四五个小时就能到，特别快。 — Từ Bắc Kinh đi tàu cao tốc đến Thượng Hải, bốn năm tiếng là tới, rất nhanh.",
+   "why": "Sau chỗ trống là 高铁 (tàu cao tốc) → cần động từ đi với phương tiện: 乘坐高铁.",
+   "ex_en": "从北京乘坐高铁去上海，四五个小时就能到，特别快。 — The high-speed train from Beijing to Shanghai only takes four or five hours.",
+   "why_en": "The blank comes before 高铁 (high-speed train), so you need the verb used with vehicles: 乘坐高铁."},
+
+  {"part": 4,
+   "ctx": "成功是跟年龄没有关系的。只要你不放弃希望，不怕辛苦，能够一直坚持努力学习，提高自己的水平和能力，就一定会成功。",
+   "ctxpy": "Chénggōng shì gēn niánlíng méiyǒu guānxì de. Zhǐyào nǐ bú fàngqì xīwàng, bú pà xīnkǔ, nénggòu yìzhí jiānchí nǔlì xuéxí, tígāo zìjǐ de shuǐpíng hé nénglì, jiù yídìng huì chénggōng.",
+   "zh": "什么样的人能获得成功？", "py": "Shénmeyàng de rén néng huòdé chénggōng?",
+   "o": [["聪明的","cōngmíng de"], ["一直努力的","yìzhí nǔlì de"], ["放弃希望的","fàngqì xīwàng de"], ["年龄大的","niánlíng dà de"]],
+   "a": "一直努力的",
+   "ev": ["能够一直坚持努力学习", "就一定会成功"],
+   "why": "Bài nói 能够一直坚持努力学习……就一定会成功 → 一直努力的. 年龄大的 sai vì thành công 跟年龄没有关系.",
+   "why_en": "The text says 能够一直坚持努力学习……就一定会成功 → 一直努力的. 年龄大的 is wrong because success 跟年龄没有关系."},
+
+  {"part": 4,
+   "ctx": null,
+   "zh": "这段话主要讲什么？", "py": "Zhè duàn huà zhǔyào jiǎng shénme?",
+   "o": [["怎样成功","zěnyàng chénggōng"], ["怎样学习","zěnyàng xuéxí"]],
+   "a": "怎样成功",
+   "why": "Câu cuối 就一定会成功 cho thấy cả đoạn nói về cách để thành công.",
+   "why_en": "The last clause, 就一定会成功, shows that the passage is about how to succeed."},
+
+  {"part": 5,
+   "zh": "市区", "py": "shìqū", "img": "hsk4-bai9-w31.jpg",
+   "t": "Nhìn tranh, tự đặt một câu tiếng Trung có dùng từ “市区”",
+   "ex": "很多人喜欢住在市区，因为买东西、看病都很方便。 / 市区的高楼很多，十分热闹。",
+   "t_en": "Look at the picture and write a Chinese sentence using “市区”"},
+
+  {"part": 5,
+   "zh": "昨天 / 他 / 去 / 郊区 / 了", "py": "zuótiān / tā / qù / jiāoqū / le",
+   "t": "Sắp xếp các từ thành câu đúng",
+   "ex": "昨天他去郊区了。",
+   "t_en": "Put the words in the correct order"}
+]}
+
+Ý nghĩa từng mục:
+
+  part    2, 3, 4 hoặc 5 như mục 3.
+  zh      đề bằng tiếng Trung. Chỗ trống viết ___ (3 dấu gạch dưới). Hội thoại thì xuống dòng bằng \n, mỗi dòng mở đầu bằng A： hoặc B：
+  py      pinyin của zh, cũng có ___ và \n ở đúng chỗ đó.
+  t       câu dẫn tiếng Việt. Phần 4 thường không cần.
+  o       các lựa chọn [chữ Hán, pinyin], từ 2 đến 8 lựa chọn. Phần 3 và 4 giữ đúng thứ tự A B C D của sách. Phần 2 web tự đảo thứ tự.
+  a       đáp án đúng: chép Y HỆT chữ Hán của lựa chọn đúng, không ghi A, B, C.
+  why     lời giải: chữ nào trong đề cho biết đáp án, và vì sao lựa chọn dễ nhầm là sai.
+  ex      phần 2 và câu điền từ ở phần 4: câu đủ chữ sau khi điền, rồi " — ", rồi nghĩa tiếng Việt. Phần 5: 1 đến 2 câu mẫu, cách nhau bằng " / ".
+  say     ghi 1 nếu muốn có nút nghe máy đọc câu đề.
+  t_en, why_en, ex_en   bản tiếng Anh của t, why, ex.
+
+  Phần 3
+  aud     "giây đầu,giây cuối" của câu đó trong file nghe (mục 5).
+  lines   lời nghe, mỗi câu một dòng: [chữ, giây đầu, giây cuối, người nói, 1 nếu câu này cho biết đáp án]. Người nói là "男", "女", "问" (câu hỏi) hoặc "" (người đọc). Chưa rõ giờ thì ghi 0, 0 cho mọi dòng.
+
+  Phần 4
+  ctx     đoạn văn. Câu sau hỏi tiếp về đoạn đó thì ghi "ctx": null. Câu không có đoạn văn thì bỏ mục ctx.
+          Chữ gạch chân trong đoạn văn thì bọc bằng ⟦ ⟧.
+  ctxpy   pinyin của đoạn văn.
+  ev      những cụm chữ trong đoạn văn cho biết đáp án, chép y hệt. Học sinh làm xong, web tô vàng các cụm này.
+  Nhóm "chọn từ điền vào chỗ trống" dùng chung 5, 6 từ: mỗi câu đều ghi đủ cả nhóm từ trong o, cùng thứ tự.
+
+  Phần 5
+  zh      từ cho sẵn phải dùng trong câu. Dạng sắp xếp thì ghi các từ cách nhau bằng " / ".
+  img     tên file tranh, ghi đủ như hsk4-bai9-w31.jpg. Không có tranh thì bỏ.
+  Mỗi bài tối đa 10 câu phần 5. Học sinh viết xong, câu được gửi cho cô chấm.
+
+Tranh cho thẻ từ vựng (không bắt buộc): thêm mục "anh" ở ngoài "q", ví dụ {"q": [...], "anh": {"祝": "hsk4-bai9-zhu.jpg", "巧克力": "hsk4-bai9-qiaokeli.jpg"}}.
+
+Pinyin:
+  - Viết liền theo từ, có dấu thanh: zhèngzài jiǎnféi, không viết zhèng zài jiǎn féi. Đầu câu và tên riêng viết hoa: Běijīng.
+  - Viết rời: hěn duō, wèi shénme, xiǎng qù, bù xiǎng, zhè cì, měi tiān, zhuōzi shang, chī le, jiàn guo.
+  - 个 là ge. 上 sau danh từ là shang, động từ là shàng. 还是 nghĩa "hay là, vẫn nên" là háishi.
+  - 不 và 一 viết theo âm đọc thật: bú è, bù xiǎng, yí ge, yì tiān. Trong câu hỏi A不A và bổ ngữ khả năng thì 不 là bu: hǎo bu hǎo, tīng bu jiàn.
+
+
+5. FILE NGHE
+
+- Mỗi bài một file nghe, tên hsk4-bai9.mp3. Cô gửi nhiều file thì ghép lại thành một.
+- Chuyển về tốc độ bit cố định để web tua đúng giây, và cho nhẹ (dưới 25 MB):
+    ffmpeg -i goc.mp3 -ac 1 -b:a 48k hsk4-bai9.mp3
+- Tính giờ trên file sau khi chuyển, theo giây, một số lẻ.
+- aud lấy từ ngay trước câu nói đầu tiên của câu đó tới hết câu hỏi. Sách thường đọc mỗi câu 2 lần: chỉ lấy lần thứ nhất.
+- Một đoạn văn có 2 câu hỏi: câu thứ hai ghi 4 số, gồm đoạn văn rồi tới câu hỏi của nó, ví dụ "330.7,358.5,378.9,382.8".
+- Tìm chỗ nghỉ: ffmpeg -i hsk4-bai9.mp3 -af silencedetect=noise=-35dB:d=0.7 -f null -
+  Nếu có công cụ nhận giọng nói (whisper) thì dùng để đối chiếu từng đoạn với lời nghe.
+- Cắt thử vài đoạn để chắc là không mất chữ đầu, không lẫn sang câu sau. Câu nào chưa chắc thì kê ra để cô nghe lại.
+
+
+6. TRANH
+
+- Lấy tranh trong file Word ra (file .docx là file zip, tranh nằm ở word/media).
+- JPG, PNG hoặc WebP, rộng 600 đến 1000 điểm, mỗi tranh dưới 300 KB.
+- Tranh phần 5 đặt tên theo số câu trong sách: hsk4-bai9-w31.jpg, hsk4-bai9-w32.jpg, ... Mỗi câu một số khác nhau.
+
+
+7. KIỂM TRA VÀ NÉN
+
+Chép đoạn dưới đây thành kiem_tra.py, để ngoài thư mục bài, rồi chạy: python3 kiem_tra.py hsk4-bai9
+Sửa hết mục PHẢI SỬA, xem lại mục NÊN XEM LẠI, và so danh sách đáp án in ra với file Word.
+Hết lỗi phải sửa thì nó tự ghi giờ làm bài (mục "luc") vào file câu hỏi và nén sẵn hsk4-bai9.zip. Web xem giờ đó để biết bản nào mới nhất, nên mỗi lần sửa xong phải chạy lại.
+Không chạy được thì tự soát theo đúng những điểm đó, tự thêm mục "luc" cạnh "q", ví dụ {"luc": "2026-12-28 09:30:00", "q": [...]}, rồi nén các file trong thư mục.
+
+----- bắt đầu kiem_tra.py -----
+import json, os, re, subprocess, sys, zipfile
+from datetime import datetime, timedelta, timezone
+
+D = sys.argv[1].rstrip("/\\")
+B = os.path.basename(os.path.abspath(D))
+loi, nhac, dap_an, so, doan, dung = [], [], [], {}, "", set()
+if not re.fullmatch(r"hsk4-bai([1-9]|1\d|20)", B):
+    sys.exit("PHẢI SỬA: tên thư mục phải như hsk4-bai9, số bài từ 1 đến 20")
+try:
+    J = json.load(open(os.path.join(D, B + ".json"), encoding="utf-8-sig"))
+    Q = J["q"]
+except OSError:
+    sys.exit(f"PHẢI SỬA: không thấy {B}.json trong thư mục {B}")
+except ValueError as e:
+    sys.exit(f"PHẢI SỬA: {B}.json viết sai cú pháp JSON: {e}")
+except (KeyError, TypeError):
+    sys.exit(f'PHẢI SỬA: {B}.json phải có dạng {{"q": [ câu 1, câu 2, ... ]}}')
+F = sorted(f for f in os.listdir(D) if not f.startswith("."))
+for f in F:
+    d = os.path.join(D, f)
+    if os.path.isdir(d):
+        loi.append(f"không để thư mục con trong {B}: {f}")
+    elif f not in (B + ".json", B + ".mp3") and not re.fullmatch(B + r"-[a-z0-9_-]+\.(jpg|jpeg|png|webp)", f):
+        loi.append(f"đổi tên file cho đúng kiểu {B}.mp3, {B}-w31.jpg, hoặc bỏ ra ngoài: {f}")
+    elif os.path.getsize(d) > 25e6:
+        loi.append(f"{f} nặng hơn 25 MB, GitHub không nhận")
+    elif f.endswith(("jpg", "jpeg", "png", "webp")) and os.path.getsize(d) > 5e5:
+        nhac.append(f"{f} nặng {os.path.getsize(d) // 1000} KB, nên thu nhỏ còn dưới 300 KB")
+han = lambda s: len(re.findall(r"[\u3400-\u9fff]", s or ""))
+nghe, dai = B + ".mp3", 0
+if nghe in F:
+    try:
+        dai = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                    os.path.join(D, nghe)], capture_output=True, text=True).stdout or 0)
+    except OSError:
+        pass
+for i, x in enumerate(Q, 1):
+    p = x.get("part")
+    so[p] = so.get(p, 0) + 1
+    ten = f"Câu thứ {i} trong file (phần {p}, câu {so[p]})"
+    sai = lambda s: loi.append(f"{ten}: {s}")
+    xem = lambda s: nhac.append(f"{ten}: {s}")
+    zh, py, o = x.get("zh") or "", x.get("py") or "", x.get("o") or []
+    if p not in (2, 3, 4, 5):
+        sai("part phải là 2, 3, 4 hoặc 5")
+        continue
+    if x.get("ctx"):
+        doan = x["ctx"]
+    if x.get("img"):
+        dung.add(x["img"])
+        if x["img"] not in F:
+            sai(f"không thấy tranh {x['img']}")
+    if p != 3 and not zh:
+        sai("thiếu đề (zh)")
+    if len(re.findall("_+", zh)) != len(re.findall("_+", py)) or re.search(r"(?<!_)(_{1,2}|_{4,})(?!_)", zh + py):
+        sai("chỗ trống phải viết ___ (3 gạch) và có ở cả zh lẫn py")
+    if zh.count("\n") != py.count("\n"):
+        xem("zh và py xuống dòng không khớp nhau")
+    for a, b in [(zh, py), (x.get("ctx"), x.get("ctxpy"))] + [(v[0], v[1] if len(v) > 1 else "") for v in o]:
+        if han(a) and not b:
+            xem(f"thiếu pinyin: {a[:16]}")
+        elif han(a) >= 6 and len(re.findall(r"[^\W\d_]+", b)) >= han(a):
+            xem(f"pinyin đang viết rời từng chữ, cần viết liền theo từ: {b[:40]}")
+    if p == 5:
+        if so[5] > 10:
+            sai("mỗi bài tối đa 10 câu phần 5")
+        if not x.get("ex"):
+            xem("chưa có câu mẫu (ex)")
+        continue
+    C = [v[0] for v in o]
+    if not 2 <= len(C) <= 8 or len(set(C)) < len(C):
+        sai("cần 2 đến 8 lựa chọn, không trùng nhau")
+    if x.get("a") not in C:
+        sai(f"đáp án không trùng y hệt lựa chọn nào: {x.get('a')}")
+    else:
+        dap_an.append(f"  phần {p} câu {so[p]}: {'ABCDEFGH'[C.index(x['a'])]} {x['a']}")
+    if not x.get("why"):
+        xem("chưa có lời giải (why)")
+    if (x.get("why") and not x.get("why_en")) or (x.get("t") and not x.get("t_en")):
+        xem("chưa có bản tiếng Anh (t_en, why_en)")
+    if p == 3:
+        try:
+            t = [float(s) for s in str(x.get("aud", "")).split(",")]
+            if len(t) % 2 or any(t[k] >= t[k + 1] for k in range(0, len(t), 2)):
+                raise ValueError
+            if nghe not in F:
+                sai(f"không thấy {nghe}")
+            elif dai and max(t) > dai + 0.5:
+                sai(f"aud vượt quá độ dài file nghe ({dai:.1f} giây)")
+        except ValueError:
+            sai('aud phải là "giây đầu,giây cuối"')
+        if not x.get("lines"):
+            xem("chưa có lời nghe (lines)")
+    for e in x.get("ev") or []:
+        if e not in doan:
+            sai(f"cụm trong ev không có trong đoạn văn: {e}")
+for k, f in (J.get("anh") or {}).items():
+    dung.add(f)
+    if f not in F:
+        loi.append(f"không thấy tranh {f} của từ {k}")
+for f in F:
+    if f not in dung and f not in (B + ".json", nghe):
+        nhac.append(f"tranh {f} chưa có câu nào dùng")
+print("Số câu:", ", ".join(f"phần {k}: {v}" for k, v in sorted(so.items(), key=lambda z: str(z[0]))))
+print("\nPHẢI SỬA:\n  " + "\n  ".join(loi) if loi else "\nKhông có lỗi phải sửa.")
+if nhac:
+    print("\nNÊN XEM LẠI:\n  " + "\n  ".join(nhac))
+print("\nĐáp án, so lại với file Word:\n" + "\n".join(dap_an))
+if not loi:
+    J["luc"] = datetime.now(timezone(timedelta(hours=7))).strftime("%Y-%m-%d %H:%M:%S")
+    json.dump(J, open(os.path.join(D, B + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    with zipfile.ZipFile(os.path.join(os.path.dirname(os.path.abspath(D)), B + ".zip"), "w", zipfile.ZIP_DEFLATED) as z:
+        for f in F:
+            z.write(os.path.join(D, f), f)
+    print(f"\nĐã ghi giờ và nén {len(F)} file vào {B}.zip")
+----- hết kiem_tra.py -----
+
+
+8. GIAO CHO CÔ
+
+- Gửi cô file hsk4-bai9.zip, nhắc cô làm tiếp bước 3 đến 6 ở đầu hướng dẫn này.
+- Báo ngắn gọn: số câu từng phần, câu nào bạn tự chọn đáp án, câu nào cô nên xem hay nghe lại.
+- Cô muốn sửa thì sửa trong thư mục cũ, giữ nguyên tên file, chạy kiem_tra.py lại rồi gửi file zip mới.
+- Nếu bạn điều khiển được trình duyệt của cô, hoặc đưa được file lên GitHub, thì hỏi cô có muốn bạn đưa lên giúp không. Cô đồng ý mới làm: đưa các file vào thư mục bai-cua-co/hsk4-bai9/ của kho lingzhilaoshi/lingzhilaoshi.github.io, nhánh main.
+  Chỉ thêm hoặc thay file trong thư mục đó. Không sửa, không xoá gì khác trong kho, vì cả web lớp chạy từ đó.
