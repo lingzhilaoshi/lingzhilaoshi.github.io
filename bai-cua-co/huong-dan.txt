@@ -13,7 +13,7 @@ LÀM BÀI
 4. Đăng nhập GitHub bằng tài khoản đã nhận lời mời, rồi mở trang này:
    https://github.com/lingzhilaoshi/lingzhilaoshi.github.io/upload/main/bai-cua-co
    Nếu trang hiện chữ "Uploads are disabled" thì đang đăng nhập nhầm tài khoản, hoặc cô chưa bấm nhận lời mời trong email của GitHub.
-5. Kéo cả thư mục hsk4-bai9 vào ô giữa trang. Đợi các file hiện đủ rồi bấm nút xanh "Commit changes" ở cuối trang.
+5. Kéo cả thư mục hsk4-bai9 vào ô giữa trang (hoặc chọn hết các file bên trong rồi kéo vào, cũng được). Đợi các file hiện đủ rồi bấm nút xanh "Commit changes" ở cuối trang.
 6. Khoảng 3 phút sau, mở web, vào Bài tập, chọn HSK4: bài đã có ở đó. Bài 1 đến 10 nằm trong HSK4 上, Bài 11 đến 20 nằm trong HSK4 下.
 
 KHI CẦN SỬA
@@ -53,7 +53,7 @@ Bài 1 đến 8 đã có bài tập trên web. Cô nhờ làm lại một trong 
 - Lời giải viết tiếng Việt đơn giản, 1 đến 2 câu. Web có cả bản tiếng Anh nên viết thêm bản tiếng Anh.
 - Từ mới, pinyin, nghĩa, ngữ pháp của bài đã có trên web, mở ra dùng cho thống nhất:
     Bài 8 đến 20:  https://lingzhilaoshi.github.io/lessons/hsk4/09-data.json   (09 là số bài, luôn 2 chữ số)
-    Bài 1 đến 7:   https://lingzhilaoshi.github.io/lessons/hsk4-7/data.json
+    Bài 1 đến 7:   https://lingzhilaoshi.github.io/lessons/hsk4-7/data.json      (7 là số bài)
   Không mở được thì dùng từ trong file Word.
 - Không đưa tên, điểm hay thông tin của học sinh vào các file này.
 
