@@ -41,7 +41,7 @@ Bạn làm ra MỘT thư mục, ví dụ cho HSK4 Bài 9:
 Rồi nén thành hsk4-bai9.zip gửi cho cô. Cô tự đưa lên web.
 Web nhận bài theo tên file, nên MỌI file đều mở đầu bằng hsk4-bai9. Tên viết thường, không dấu, không có khoảng trắng, số bài từ 1 đến 20.
 Không phải làm trang web. Web lớp có sẵn trang bài tập, chỉ cần dữ liệu đúng dạng dưới đây.
-Bài 1 đến 8 đã có bài tập trên web. Cô nhờ làm lại một trong các bài đó thì báo cho cô biết là bài mới sẽ thay bài đang có.
+Cô nhờ làm lại bài đã có bài tập trên web thì báo cho cô biết là bài mới sẽ thay bài đang có.
 
 
 2. QUY TẮC
